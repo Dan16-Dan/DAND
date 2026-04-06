@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Water Tracker icon">
+  <rect width="512" height="512" rx="96" fill="#2196f3" />
+  <path d="M256 96c48 57 117 128 117 195a117 117 0 1 1-234 0c0-67 69-138 117-195Z" fill="#ffffff" />
+  <path d="M256 177c-28 35-64 75-64 114a64 64 0 0 0 128 0c0-39-36-79-64-114Z" fill="#90caf9" />
+</svg>
