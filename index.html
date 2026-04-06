@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2196f3" />
+  <meta name="description" content="Track daily water intake with a simple offline-ready PWA." />
+  <title>Water Intake Tracker</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/icon-192.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Water Intake Tracker</h1>
+      <p>Track your daily hydration progress.</p>
+    </header>
+
+    <section class="counter-card" aria-live="polite" aria-atomic="true">
+      <p class="label">Glasses today</p>
+      <p id="count" class="count">0</p>
+      <p id="status" class="status"></p>
+    </section>
+
+    <section class="actions" aria-label="Water intake controls">
+      <button id="addBtn" type="button" class="btn primary">+ Add Glass</button>
+      <button id="removeBtn" type="button" class="btn secondary">- Remove Glass</button>
+      <button id="resetBtn" type="button" class="btn danger">Reset Day</button>
+    </section>
+
+    <section id="installSection" class="install-section" aria-label="Install app" hidden>
+      <button id="installBtn" type="button" class="btn install">Install App</button>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

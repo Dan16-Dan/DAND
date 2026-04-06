@@ -1,0 +1,149 @@
+:root {
+  color-scheme: light;
+  --bg: #e3f2fd;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #2196f3;
+  --primary-dark: #1976d2;
+  --danger: #dc2626;
+  --danger-dark: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #f8fbff);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.app {
+  width: min(100%, 480px);
+  background: var(--card);
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.12);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 2vw + 1rem, 2rem);
+}
+
+.app-header p {
+  margin: 0.45rem 0 1rem;
+  color: var(--muted);
+}
+
+.counter-card {
+  background: #f8fbff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.label {
+  margin: 0;
+  color: var(--muted);
+}
+
+.count {
+  margin: 0.45rem 0;
+  font-size: clamp(2.5rem, 4vw + 1rem, 3.5rem);
+  font-weight: 700;
+}
+
+.status {
+  margin: 0;
+  min-height: 1.25rem;
+  color: #2563eb;
+  font-size: 0.95rem;
+}
+
+.actions {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.install-section {
+  margin-top: 0.8rem;
+}
+
+.btn {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  min-height: 52px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.05s ease, opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.primary {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.primary:hover {
+  background: var(--primary-dark);
+}
+
+.secondary {
+  background: #eff6ff;
+  color: #1e3a8a;
+  border: 1px solid #bfdbfe;
+}
+
+.secondary:hover {
+  background: #dbeafe;
+}
+
+.danger {
+  background: var(--danger);
+  color: #ffffff;
+}
+
+.danger:hover {
+  background: var(--danger-dark);
+}
+
+.install {
+  width: 100%;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.install:hover {
+  background: #0d5f59;
+}
+
+@media (min-width: 740px) {
+  .app {
+    width: min(100%, 620px);
+    padding: 1.5rem;
+  }
+
+  .actions {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
